@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Printable FreeCell Move Table: How Many Cards You Can Move and the Formula</title><meta name="description" content="Printable FreeCell Move Table: How Many Cards You Can Move and the Formula."><link rel="canonical" href="https://bvnkame.github.io/puzzle-cheat-sheets/freecell-move-table.html"><style>body{font:17px/1.65 system-ui,sans-serif;max-width:720px;margin:auto;padding:20px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #99a;padding:5px;font-size:15px;text-align:left}.d{font-size:14px;color:#667;border-top:1px solid #dde;padding-top:10px}@media(prefers-color-scheme:dark){body{background:#12161b;color:#e6e9ee}a{color:#7cc0ff}}</style></head><body><p><a href="https://bvnkame.github.io/puzzle-cheat-sheets/">Puzzle cheat sheets</a></p><h1>Printable FreeCell Move Table: How Many Cards You Can Move and the Formula</h1><p>Under strict FreeCell rules, only one card moves at a time. Moving an ordered alternating-color run—called a supermove—is simply a shortcut for parking single cards in open free cells and empty tableau columns, moving the base card, and reassembling the stack. Print or save the formulas and chart below to check big transfers at a glance.</p>
+<h2>The Supermove Formulas</h2>
+<p>Let <code>N</code> be your currently empty free cells (0 to 4) and <code>M</code> be your currently empty columns:</p>
+<ul>
+<li><strong>Moving onto an occupied column:</strong> <code>(N + 1) * 2^M</code> cards. With <code>N</code> free cells alone you can shift <code>N + 1</code> cards, and every empty column available for staging doubles that total.</li>
+<li><strong>Moving into one of the empty columns:</strong> <code>(N + 1) * 2^(M - 1)</code> cards (when <code>M</code> is at least 1). Because the destination column ceases to be empty once the first sub-stack lands there, only <code>M - 1</code> empty columns remain as temporary helpers—cutting capacity in half.</li>
+</ul>
+<p>For example, with <code>N = 2</code> empty free cells and <code>M = 2</code> empty columns, you can move <code>(2 + 1) * 2^2 = 12</code> cards onto a matching higher card in an occupied column, but only <code>(2 + 1) * 2^1 = 6</code> cards into one of those two empty columns.</p>
+<h2>Printable FreeCell Capacity Table</h2>
+<table>
+<tr> <th>Empty Columns (M) and Target</th> <th>N=0</th> <th>N=1</th> <th>N=2</th> <th>N=3</th> <th>N=4</th> </tr>
+<tr> <td>M=0, onto occupied column</td> <td>1</td> <td>2</td> <td>3</td> <td>4</td> <td>5</td> </tr>
+<tr> <td>M=1, into empty column</td> <td>1</td> <td>2</td> <td>3</td> <td>4</td> <td>5</td> </tr>
+<tr> <td>M=1, onto occupied column</td> <td>2</td> <td>4</td> <td>6</td> <td>8</td> <td>10</td> </tr>
+<tr> <td>M=2, into empty column</td> <td>2</td> <td>4</td> <td>6</td> <td>8</td> <td>10</td> </tr>
+<tr> <td>M=2, onto occupied column</td> <td>4</td> <td>8</td> <td>12</td> <td>16</td> <td>20</td> </tr>
+<tr> <td>M=3, into empty column</td> <td>4</td> <td>8</td> <td>12</td> <td>16</td> <td>20</td> </tr>
+<tr> <td>M=3, onto occupied column</td> <td>8</td> <td>16</td> <td>24</td> <td>32</td> <td>40</td> </tr>
+<tr> <td>M=4, into empty column</td> <td>8</td> <td>16</td> <td>24</td> <td>32</td> <td>40</td> </tr>
+<tr> <td>M=4, onto occupied column</td> <td>16</td> <td>32</td> <td>48</td> <td>64</td> <td>80</td> </tr>
+</table>
+<p>Because a full descending run from King down to Ace holds at most 13 cards in a standard deck, any table entry of 13 or higher lets you shift an entire built sequence.</p>
+<p><a href="https://play.google.com/store/apps/details?id=com.nabigame.solitaire.card.games&amp;utm_source=cheatsheets&amp;utm_medium=satellite&amp;utm_campaign=freecell">Solitaire Card Games</a> by NabiGame Studio lets you play FreeCell alongside Klondike and Spider on a clean green table, with undo, hints, auto-complete, daily deals, win-rate and streak statistics, and an online race mode. It is free to play with ads, requires no account, and works offline except for the online race.</p><p class="d">Written by NabiGame Studio, which makes the app mentioned here. Contact: hello@nabigame.com</p></body></html>
